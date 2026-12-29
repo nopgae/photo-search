@@ -1,0 +1,8 @@
+{
+ "use_extra": false,
+ "image_signal": "sum",
+ "image_threshold": 0.8673,
+ "image_maybe": 0.8,
+ "text_prefix": "a photo of ",
+ "text_threshold": 0.2858
+}

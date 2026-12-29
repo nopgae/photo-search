@@ -1,0 +1,1611 @@
+{
+ "source": "https://github.com/alexeygrigorev/clothing-dataset",
+ "commit": "7ed86a9cc56763b6acb35e41cb35184e43a5d218",
+ "license": "CC0 1.0",
+ "splits": {
+  "dev": [
+   {
+    "id": "43b4bd38-ab47-4ebf-8862-0eaff744b047",
+    "label": "Shoes"
+   },
+   {
+    "id": "9e27ae62-9bdc-497c-b8cb-745252b6c232",
+    "label": "Shoes"
+   },
+   {
+    "id": "38cf3258-0817-4a90-917c-5bda3c93bc99",
+    "label": "Shoes"
+   },
+   {
+    "id": "d03275bf-bd54-4319-b036-31d7c697eed4",
+    "label": "Shoes"
+   },
+   {
+    "id": "3a5f03b9-9afb-4fd4-bc3e-2eb56f83801d",
+    "label": "Shoes"
+   },
+   {
+    "id": "d53159b1-2e6b-409b-9470-a901bd593dcb",
+    "label": "Shoes"
+   },
+   {
+    "id": "5e577f40-dd22-4b40-9827-ce6cae5ac3fd",
+    "label": "Shoes"
+   },
+   {
+    "id": "598fb3d5-2ffc-44f1-af7a-1346edafc364",
+    "label": "Shoes"
+   },
+   {
+    "id": "2dfbea36-6802-473c-b948-60a1e6181534",
+    "label": "Shoes"
+   },
+   {
+    "id": "8e9a0079-75b0-4c3f-871e-b337b3217543",
+    "label": "Shoes"
+   },
+   {
+    "id": "84cfca64-c7c9-427b-af29-6afa22ce7a8d",
+    "label": "Shoes"
+   },
+   {
+    "id": "189a94de-6df7-4723-993c-c0c4054f1624",
+    "label": "Shoes"
+   },
+   {
+    "id": "7bb0226b-f068-4b46-9e40-1e5110319fcd",
+    "label": "Shoes"
+   },
+   {
+    "id": "208c452c-6393-4f47-bed4-eecba5fd91e7",
+    "label": "Shoes"
+   },
+   {
+    "id": "b076b1c5-4426-46ec-9e15-4c785586f1c9",
+    "label": "Shoes"
+   },
+   {
+    "id": "5bb088ac-ea91-419b-851e-1b04b7ce57db",
+    "label": "Shoes"
+   },
+   {
+    "id": "6829991a-d8ef-49b6-a603-77059fe9f829",
+    "label": "Shoes"
+   },
+   {
+    "id": "f5dbed9d-7455-4876-9059-bc90c0519ed0",
+    "label": "Shoes"
+   },
+   {
+    "id": "d748ed88-9bf7-402e-98a9-7a4c65582e48",
+    "label": "Shoes"
+   },
+   {
+    "id": "693cf00e-0465-4645-9779-d9f42aae09bd",
+    "label": "Shoes"
+   },
+   {
+    "id": "08215318-faff-4037-bee9-5bceb0af7747",
+    "label": "Shoes"
+   },
+   {
+    "id": "ad0352de-3584-4ed7-8e80-083908297db8",
+    "label": "Shoes"
+   },
+   {
+    "id": "bf4d2b72-f4f9-47aa-ba99-d5bfedc68342",
+    "label": "Shoes"
+   },
+   {
+    "id": "8c2759e4-2ff5-4cf8-8ac9-88501c634cae",
+    "label": "Shoes"
+   },
+   {
+    "id": "261b36f3-5c90-4d89-93d2-0d20a7782287",
+    "label": "Shoes"
+   },
+   {
+    "id": "30021bac-2f3c-4405-a887-9d6cdfef2e83",
+    "label": "Shoes"
+   },
+   {
+    "id": "b1299dd2-18e7-4d59-a7dc-f6eb14686572",
+    "label": "Shoes"
+   },
+   {
+    "id": "edc4de7a-415c-422e-9668-e98fc52baea7",
+    "label": "Shoes"
+   },
+   {
+    "id": "e454baf3-5081-42fe-a145-e244e9a5edd2",
+    "label": "Shoes"
+   },
+   {
+    "id": "ca045c6f-5bb5-4e8f-ae75-b177c01e6137",
+    "label": "Shoes"
+   },
+   {
+    "id": "8743de52-ca70-43e5-8e3c-12a1834cb120",
+    "label": "Shoes"
+   },
+   {
+    "id": "fe177283-e19e-479e-a495-fdd3a477bd4a",
+    "label": "Shoes"
+   },
+   {
+    "id": "c575d614-707d-47f6-80b2-ecfe64ea9053",
+    "label": "Shoes"
+   },
+   {
+    "id": "cf846233-591b-43e6-865c-0365caa69aa5",
+    "label": "Shoes"
+   },
+   {
+    "id": "dc0d9ba1-165e-46d8-bdb1-fba1d753ead8",
+    "label": "Shoes"
+   },
+   {
+    "id": "6cb6102f-cf2a-4b60-8b44-97e8b8e1e4f2",
+    "label": "Shoes"
+   },
+   {
+    "id": "61bbb3a2-2ee0-47bd-b3f9-2675b3076302",
+    "label": "Shoes"
+   },
+   {
+    "id": "a7b367e2-59ef-48c2-93d7-bd3d17a12c3a",
+    "label": "Shoes"
+   },
+   {
+    "id": "45a08ae9-3f8f-4303-a050-7bb171fbac19",
+    "label": "Shoes"
+   },
+   {
+    "id": "51c73057-ed52-4bf3-afa8-34a015301565",
+    "label": "Shoes"
+   },
+   {
+    "id": "a46832d2-a6fd-43e4-a447-4193f5071789",
+    "label": "Shoes"
+   },
+   {
+    "id": "99df5351-ca44-4291-9fc6-844993b24280",
+    "label": "Shoes"
+   },
+   {
+    "id": "bf583ce5-a849-44b8-afe9-59ab221d9d27",
+    "label": "Shoes"
+   },
+   {
+    "id": "3ad2f431-cc51-45af-9e4c-8b13f3b6772c",
+    "label": "Shoes"
+   },
+   {
+    "id": "8232d894-43f1-4adb-8622-5df9d65929c6",
+    "label": "Shoes"
+   },
+   {
+    "id": "75557d1e-b607-4918-82d0-b3f14f31d5a7",
+    "label": "Shoes"
+   },
+   {
+    "id": "e938611b-9f82-4096-93ae-536ab6d7bb4d",
+    "label": "Shoes"
+   },
+   {
+    "id": "e0b088bd-41de-4b38-b6e8-c2d3b2bbc53c",
+    "label": "Shoes"
+   },
+   {
+    "id": "c224d361-b064-41e3-9c21-45335e840a6f",
+    "label": "Shoes"
+   },
+   {
+    "id": "cd5db7ac-77b1-4b6d-86f2-3ad1323029c3",
+    "label": "Shoes"
+   },
+   {
+    "id": "9ff58614-1b66-417d-9fd5-cd929425d03b",
+    "label": "Shoes"
+   },
+   {
+    "id": "c287c715-21bb-420c-ad4d-128d2dd3078d",
+    "label": "Shoes"
+   },
+   {
+    "id": "454fd50e-89eb-412b-b16c-17f1730ed9b5",
+    "label": "Shoes"
+   },
+   {
+    "id": "f6486e32-eaed-45e2-b506-2a71c83d36a3",
+    "label": "Shoes"
+   },
+   {
+    "id": "b2d23f7d-32af-4b91-a8c5-2cb5b6cec6b1",
+    "label": "Shoes"
+   },
+   {
+    "id": "bbd52702-8038-4658-bcab-d6ee6586dd01",
+    "label": "Shoes"
+   },
+   {
+    "id": "9f922e1a-0627-489b-9e0f-f8dd3fb520c9",
+    "label": "Shoes"
+   },
+   {
+    "id": "d9218439-14f1-46fa-8c35-f17f112b08fe",
+    "label": "Shoes"
+   },
+   {
+    "id": "d9d9456b-3398-4684-9d0b-e52dfbd0e491",
+    "label": "Shoes"
+   },
+   {
+    "id": "76bf8091-4b76-41f9-b7a8-825747e4f39d",
+    "label": "Shoes"
+   },
+   {
+    "id": "3c4df256-fc57-4379-8368-0c1fa0effcae",
+    "label": "Shoes"
+   },
+   {
+    "id": "ac07a0bf-533e-4e22-9b8d-35cec894b207",
+    "label": "Shoes"
+   },
+   {
+    "id": "240bafc9-4c27-4d14-975a-4efe38c26cc8",
+    "label": "Shoes"
+   },
+   {
+    "id": "b3586849-9c97-4f0b-81cf-80664fe91e08",
+    "label": "Shoes"
+   },
+   {
+    "id": "eb1677ad-53da-4b3f-bced-e5c01a7e64bf",
+    "label": "Shoes"
+   },
+   {
+    "id": "7dc1ee94-a507-4160-96d4-276364e31c3c",
+    "label": "Shoes"
+   },
+   {
+    "id": "51c9d43b-439e-4846-882f-8ef26062fcb9",
+    "label": "Shoes"
+   },
+   {
+    "id": "9b68ea5b-6589-4468-bad4-231cf47a60ae",
+    "label": "Shoes"
+   },
+   {
+    "id": "ab70eea8-6103-4dbc-a135-8085d222f03a",
+    "label": "Shoes"
+   },
+   {
+    "id": "d10acc75-b240-4e72-822e-7f1279ed7caa",
+    "label": "Shoes"
+   },
+   {
+    "id": "9c7475ee-d095-47b6-a1e5-a83b8be68a6f",
+    "label": "Shoes"
+   },
+   {
+    "id": "ac8a9f3c-6436-4bfa-8a08-978ec833045c",
+    "label": "Shoes"
+   },
+   {
+    "id": "1ece3817-f6ca-46a2-b514-f2d3de572399",
+    "label": "Shoes"
+   },
+   {
+    "id": "d68db0de-f19c-409f-a1d2-11beba864afb",
+    "label": "Shoes"
+   },
+   {
+    "id": "6d36bed9-c236-4bc0-81af-99bc657419bc",
+    "label": "Shoes"
+   },
+   {
+    "id": "0a30baec-1938-47c5-b495-68a51701b43d",
+    "label": "Shoes"
+   },
+   {
+    "id": "16fd381e-9da4-493b-aa53-c217eab6bff0",
+    "label": "Shoes"
+   },
+   {
+    "id": "0bacb2c4-3d90-4835-b23e-aa7c2284d1bc",
+    "label": "Shoes"
+   },
+   {
+    "id": "7d5a20ff-6431-404e-9870-78140166cf7a",
+    "label": "Shoes"
+   },
+   {
+    "id": "778b036d-be9c-4ff0-8db0-29f3cf24c579",
+    "label": "Shoes"
+   },
+   {
+    "id": "b94ae406-239e-45d2-a40b-1ec2fb0a8d17",
+    "label": "Shoes"
+   },
+   {
+    "id": "33a07241-01ee-4e64-97f6-e0cc65ae4f5c",
+    "label": "Shoes"
+   },
+   {
+    "id": "b7935371-743f-4ad4-9a48-fdb9d0bca9e4",
+    "label": "Shoes"
+   },
+   {
+    "id": "523ba963-d904-425e-987c-4972f2800a5c",
+    "label": "Shoes"
+   },
+   {
+    "id": "82fd1225-3950-496c-8bbd-36f57007ecd5",
+    "label": "Shoes"
+   },
+   {
+    "id": "d47373ee-c527-43de-831f-f8006c109476",
+    "label": "Shoes"
+   },
+   {
+    "id": "765235f1-0e47-436f-8d09-665463c8c6ca",
+    "label": "Shoes"
+   },
+   {
+    "id": "6911b9c4-e3f6-4ff0-9451-610dce3c6ebf",
+    "label": "Shoes"
+   },
+   {
+    "id": "70d6fdd0-4a24-429f-a00c-dc946a90f9e3",
+    "label": "Shoes"
+   },
+   {
+    "id": "ade4c3c3-86ce-4187-b601-989279c0592d",
+    "label": "Shoes"
+   },
+   {
+    "id": "c96187e8-185a-48ce-aacb-29c41230dbb0",
+    "label": "Shoes"
+   },
+   {
+    "id": "c72f789c-ccc0-4d12-9b23-8e17f68fd224",
+    "label": "Shoes"
+   },
+   {
+    "id": "d44b95d4-ad70-4821-85d5-397f06d28df5",
+    "label": "Shoes"
+   },
+   {
+    "id": "1194757c-6518-4f24-9cbd-070b42cf4bc6",
+    "label": "Shoes"
+   },
+   {
+    "id": "04fa06fb-d71a-4293-9804-fe799375a682",
+    "label": "Shoes"
+   },
+   {
+    "id": "253dc2b9-f49e-4f55-9917-c9005c29bbd9",
+    "label": "Shoes"
+   },
+   {
+    "id": "50f6bd8d-cf7a-4cb7-a1e8-190618947ef4",
+    "label": "Shoes"
+   },
+   {
+    "id": "e787428b-ff3b-4018-8fbd-bff485db291d",
+    "label": "Shoes"
+   },
+   {
+    "id": "cedf742b-bf77-4240-93cb-c02b6e473593",
+    "label": "Shoes"
+   },
+   {
+    "id": "6190369c-a306-4fb6-801e-98ddcbe21435",
+    "label": "Shoes"
+   },
+   {
+    "id": "be33ec4c-a7d8-4a8a-a15f-e2d5c993decb",
+    "label": "Hat"
+   },
+   {
+    "id": "576ea34f-b4e3-4269-b99d-e97343549a8a",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "a94791db-897f-4f65-9741-200ee61e911d",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "86f0720d-a496-4de8-8f8e-9abe36cf1650",
+    "label": "Skirt"
+   },
+   {
+    "id": "d595cc6d-bff8-4078-bf45-797f34e2d47c",
+    "label": "Blazer"
+   },
+   {
+    "id": "39d63307-80bb-46d0-b39d-bb6556d90507",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "1d407629-87e5-4702-b9fc-e3b19de93570",
+    "label": "Pants"
+   },
+   {
+    "id": "f341e492-7c08-49dd-ba45-b1095d0239f1",
+    "label": "Undershirt"
+   },
+   {
+    "id": "e2e01ea2-418c-4ce5-a638-4342f33094e3",
+    "label": "Pants"
+   },
+   {
+    "id": "d7dfcea1-9e64-4eb8-9293-e570f48d4c01",
+    "label": "Hat"
+   },
+   {
+    "id": "363e32eb-7548-4d71-aea6-c8b6a0cbb9a2",
+    "label": "Shirt"
+   },
+   {
+    "id": "550cf9c1-e3a5-4104-b219-0d4155453308",
+    "label": "Hoodie"
+   },
+   {
+    "id": "b5a38d12-747c-4e7b-8530-cb21be5742cc",
+    "label": "Pants"
+   },
+   {
+    "id": "f2ed2a21-1f1d-4c4f-b814-ea534d7bc397",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "d8445328-a318-434b-9c4e-fa29cf04be41",
+    "label": "Shirt"
+   },
+   {
+    "id": "38c6d7f6-91c0-4855-9f00-24863eb49370",
+    "label": "Pants"
+   },
+   {
+    "id": "6d57d841-f0f9-4aa2-971f-0149ce938319",
+    "label": "Outwear"
+   },
+   {
+    "id": "a10eee1b-7361-44c4-9dd8-90e91e083573",
+    "label": "Dress"
+   },
+   {
+    "id": "4e788cda-1b2a-43dd-ad4f-8a275475ea88",
+    "label": "Dress"
+   },
+   {
+    "id": "205092bd-f565-421f-a9fc-d59b6c960b84",
+    "label": "Pants"
+   },
+   {
+    "id": "eb56158d-dc68-4d2f-bff1-96ddb8a92b4f",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "14c2f75c-458b-49cc-b3c7-5d4c30d416a7",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "9b771b16-2700-41ea-8b87-179324fbe107",
+    "label": "Shirt"
+   },
+   {
+    "id": "f35f7caa-348c-45fd-9579-406230070e11",
+    "label": "Blazer"
+   },
+   {
+    "id": "12f9e1b9-6ef2-4d56-b91f-4a068a6e1a96",
+    "label": "Outwear"
+   },
+   {
+    "id": "b7d4f382-14f4-40f2-8fce-f32b08f0c553",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "f5f193c8-5953-4fc8-a385-27352b7c75ea",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "7ec3c84f-6c41-40bf-8248-f89846c6be6c",
+    "label": "Skirt"
+   },
+   {
+    "id": "1a35c834-092c-4777-947f-566372c0221d",
+    "label": "Blazer"
+   },
+   {
+    "id": "5e6fbee0-4783-4744-a6ba-e37a56e7d347",
+    "label": "Hat"
+   },
+   {
+    "id": "1dfed9b7-d0c3-4c6b-aa8b-e827b3558c0c",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "8af41bb9-0a8c-41bd-87b9-66c11812929a",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "a04786b1-80e1-4e10-903a-36ca728c9b53",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "687dd295-0b3d-4fce-aefe-1e72aaf0e687",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "33bd8f87-ea14-4360-a980-ea4ea748c929",
+    "label": "Blazer"
+   },
+   {
+    "id": "e3c2ae0c-6ca2-49a9-9bb4-e2e9346828b0",
+    "label": "Hat"
+   },
+   {
+    "id": "cb84bc2d-863e-4e5e-bc69-8be2b5975390",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "3c9c2f96-3e55-4c75-9a21-bbbc6c7d96e7",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "e912d309-20d4-44c1-887d-43c4e59c76be",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "7fcb9c5b-958a-4407-a8f8-6377979bbf32",
+    "label": "Pants"
+   },
+   {
+    "id": "644a1b3b-b434-4bbf-8d12-b81dc1a77bd8",
+    "label": "Blazer"
+   },
+   {
+    "id": "84a4a5a4-fb02-4009-916d-7e82d65c3e12",
+    "label": "Pants"
+   },
+   {
+    "id": "db7b1bb1-f405-4c45-978a-958e02664a4d",
+    "label": "Polo"
+   },
+   {
+    "id": "6bbcfcef-9b5d-4ba7-abb5-ed1881479959",
+    "label": "Top"
+   },
+   {
+    "id": "74be6d25-8e2d-4189-ab13-725af704fe41",
+    "label": "Pants"
+   },
+   {
+    "id": "b524ee06-ab17-4e0f-8e79-40d12c275d92",
+    "label": "Skirt"
+   },
+   {
+    "id": "f8ed83e3-5d6f-4f78-8838-2d6b8836d98b",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "3972b4a1-41b6-4333-8f65-e6a776e94e18",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "e1f20e35-4fb9-4f2d-ac90-eab49aca8359",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "3f0123ba-6933-4d5a-b9d0-01cd913bce09",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "303d4ddf-0d8a-4389-9943-b5fd0fc0843f",
+    "label": "Pants"
+   },
+   {
+    "id": "3175a932-43ce-46fd-8599-37f375b1f776",
+    "label": "Dress"
+   },
+   {
+    "id": "112c0b70-cdf7-4cb2-800f-e4f68f2d7a81",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "235161c9-4d33-4c76-8fb1-cee0355aee45",
+    "label": "Top"
+   },
+   {
+    "id": "974964a0-77cc-47b3-a54f-57eea90bb3fe",
+    "label": "Dress"
+   },
+   {
+    "id": "7d2cef93-2a52-4462-9b3c-4571c7cf3e0a",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "211a70ff-07b8-459b-b574-dfe874781ed2",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "d4e9cf66-6805-4a90-a34e-ffc7cf95b064",
+    "label": "Outwear"
+   },
+   {
+    "id": "5e0c1b76-5405-4192-9dd0-3b3fd46060a9",
+    "label": "Hoodie"
+   },
+   {
+    "id": "22010881-1ce3-4244-91de-e32574240a3e",
+    "label": "Outwear"
+   },
+   {
+    "id": "e4f8a796-8963-4a43-8e20-de6430d33780",
+    "label": "Dress"
+   },
+   {
+    "id": "b9e6ff63-efb5-483c-8243-d0853e1b9688",
+    "label": "Dress"
+   },
+   {
+    "id": "1ae0fc32-65dc-4373-9550-6b74732bf72e",
+    "label": "Shirt"
+   },
+   {
+    "id": "1fd19366-a938-4eb3-83c9-4bc474f495be",
+    "label": "Blazer"
+   },
+   {
+    "id": "6f7e039f-85a2-47dd-9cc2-b2cbd64367a5",
+    "label": "Skirt"
+   },
+   {
+    "id": "bbf0d9c7-663d-46d1-a9f8-66e8e5678541",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "0c6472ac-e3f8-443b-a884-2e60562c35b1",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "3c8cc00a-fa65-43e9-b4f0-5f836fba322d",
+    "label": "Top"
+   },
+   {
+    "id": "0f68a868-80dd-4234-8138-fba6d9ce4c7c",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "f9b5db75-cc6e-4883-ba11-2ef61dd58371",
+    "label": "Pants"
+   },
+   {
+    "id": "d69bda44-f17c-4f19-ad35-ecab00301e74",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "da9a24f3-3bfd-420e-9f5f-12e67662d5af",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "e9607c19-d3fb-4797-ae2d-d03afca1b9ef",
+    "label": "Pants"
+   },
+   {
+    "id": "80f0c986-0a06-419c-97a5-c56d6bd3d840",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "78ca5eae-827e-4966-9fee-420e85cf95e2",
+    "label": "Outwear"
+   },
+   {
+    "id": "74534ec4-f248-4b4e-9fed-a4ffd0d1024e",
+    "label": "Undershirt"
+   },
+   {
+    "id": "0d639320-434a-469f-a9b7-d1f8e3b1f22a",
+    "label": "Dress"
+   },
+   {
+    "id": "e6abee3d-9e61-4f3f-b523-3f1a1264ab8f",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "6ab4969c-d43e-4e7d-abb5-a5020bffcf91",
+    "label": "Pants"
+   },
+   {
+    "id": "a8f612a6-a966-451b-9dd3-364a4b200dc1",
+    "label": "Hat"
+   },
+   {
+    "id": "4ef0dece-adfc-4036-ad34-922d607d4bd5",
+    "label": "Blouse"
+   },
+   {
+    "id": "eaebcbd6-c54d-435e-a679-13ca18e96e4c",
+    "label": "Shorts"
+   },
+   {
+    "id": "56f8579b-7609-499c-b95e-6be249d855d3",
+    "label": "Pants"
+   },
+   {
+    "id": "2ecf75b3-7deb-4a26-9e53-fe7d49761a03",
+    "label": "Blazer"
+   },
+   {
+    "id": "420f5211-5289-4e07-af92-264570ed7362",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "c1fe04e9-f2b4-4da8-a3cd-e11106c1a4cc",
+    "label": "Shorts"
+   },
+   {
+    "id": "b9a10398-fdc0-425d-ac63-3b80b45eb899",
+    "label": "Shorts"
+   },
+   {
+    "id": "e3c6d5c9-3258-4aaa-992f-eef756c5fe20",
+    "label": "Pants"
+   },
+   {
+    "id": "5d35805d-9064-430c-90f9-a9395d116a8c",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "7fc78f14-68ad-4daa-ad8d-5e016016c680",
+    "label": "Dress"
+   },
+   {
+    "id": "7dc9022e-5c1b-4d8e-8b36-8790f15f4b6d",
+    "label": "Pants"
+   },
+   {
+    "id": "6e6c0edc-7544-4907-85fe-eaaf15d0327f",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "f309b378-084e-4709-9519-7087175395ca",
+    "label": "Skirt"
+   },
+   {
+    "id": "58d54528-9eb3-4188-beca-892932f360a7",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "ef4afaa2-ce6f-4063-83ad-beac8d201e67",
+    "label": "Shirt"
+   },
+   {
+    "id": "8219480b-f427-49ce-b823-2119278c42cd",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "c5b49a04-f4c8-46bd-ab2c-ccc65a1b6308",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "2c3533f9-2998-4c22-aa81-d0e519cc6669",
+    "label": "Hat"
+   },
+   {
+    "id": "de9cb15f-6aa5-4674-8b59-32370338dcef",
+    "label": "Shorts"
+   },
+   {
+    "id": "4efd804b-6c0e-48c5-9467-be5fcd5e3cf7",
+    "label": "T-Shirt"
+   }
+  ],
+  "test": [
+   {
+    "id": "35707ebd-0264-4bbf-b5f2-a33c5c4bff4d",
+    "label": "Shoes"
+   },
+   {
+    "id": "fb0e4090-f7e7-424a-aa85-44daffcea9a1",
+    "label": "Shoes"
+   },
+   {
+    "id": "4be01935-1fff-4595-aac4-b0a0963b4706",
+    "label": "Shoes"
+   },
+   {
+    "id": "425050a8-15a4-432f-8454-7e81a6ea1116",
+    "label": "Shoes"
+   },
+   {
+    "id": "5bafda7e-d269-49e4-b2bb-a7a769f061f5",
+    "label": "Shoes"
+   },
+   {
+    "id": "0ca7f456-e16e-4afe-ab4e-9639719ec0b5",
+    "label": "Shoes"
+   },
+   {
+    "id": "b2d00753-c0bd-48f9-95f2-18a91ea62206",
+    "label": "Shoes"
+   },
+   {
+    "id": "b00f4c40-c1b2-4fcb-9380-12b1134cd3ed",
+    "label": "Shoes"
+   },
+   {
+    "id": "a3afcbf4-8cfc-45ce-88ab-730bdc369cab",
+    "label": "Shoes"
+   },
+   {
+    "id": "132e5fa5-ed38-4293-8dff-20727b6b5ac2",
+    "label": "Shoes"
+   },
+   {
+    "id": "242800cc-22b6-4b9d-94c8-a40851021644",
+    "label": "Shoes"
+   },
+   {
+    "id": "5923677d-f3c1-461a-9e77-73858ad2dcbe",
+    "label": "Shoes"
+   },
+   {
+    "id": "1e170a9f-9437-4eae-bd67-389c48b93ff9",
+    "label": "Shoes"
+   },
+   {
+    "id": "9fb6f6da-e937-458c-90e9-5a6265ae8b6a",
+    "label": "Shoes"
+   },
+   {
+    "id": "90a36044-7090-4bef-9159-6e2e3309234a",
+    "label": "Shoes"
+   },
+   {
+    "id": "9e042afb-d2cb-49a2-ae53-7cd54995f78d",
+    "label": "Shoes"
+   },
+   {
+    "id": "b5b1359c-f143-4955-a523-25c240777b9b",
+    "label": "Shoes"
+   },
+   {
+    "id": "b232d13e-54fc-4c3a-9479-040932738ab3",
+    "label": "Shoes"
+   },
+   {
+    "id": "3ebf66af-1f51-4e17-ba48-6e256d1595e5",
+    "label": "Shoes"
+   },
+   {
+    "id": "264f8d64-c5f0-45ab-9361-8ea9d8e0f5db",
+    "label": "Shoes"
+   },
+   {
+    "id": "83bd321b-ca56-4603-8851-7375d0740ecc",
+    "label": "Shoes"
+   },
+   {
+    "id": "ea4afd28-2e6b-41c8-9d10-6bce862a482c",
+    "label": "Shoes"
+   },
+   {
+    "id": "b1cdebb9-7c51-442e-9ae6-4adba2ea7e0a",
+    "label": "Shoes"
+   },
+   {
+    "id": "a28a7997-95cb-4e05-907d-bb7a5c35c7f9",
+    "label": "Shoes"
+   },
+   {
+    "id": "8dc068c8-245a-4d42-9beb-d704fb7d3feb",
+    "label": "Shoes"
+   },
+   {
+    "id": "9401f8a2-b495-4383-b5fa-cfd2c414bffb",
+    "label": "Shoes"
+   },
+   {
+    "id": "fcd313d2-0e91-450d-a613-e9f5e91a47da",
+    "label": "Shoes"
+   },
+   {
+    "id": "65368501-a7a8-4552-9035-7e812b9b4828",
+    "label": "Shoes"
+   },
+   {
+    "id": "d3e084a7-7471-4a4d-8b2d-8522832839ed",
+    "label": "Shoes"
+   },
+   {
+    "id": "f72b6737-47de-4b8f-a1f0-a874d3d591b6",
+    "label": "Shoes"
+   },
+   {
+    "id": "29003421-15e6-41f1-9c65-c0abdfcfaa6e",
+    "label": "Shoes"
+   },
+   {
+    "id": "fd235c36-a30a-4aa9-8cb6-d1b0a450d737",
+    "label": "Shoes"
+   },
+   {
+    "id": "f3510847-65cb-4b60-8d72-4c02d5ae6c85",
+    "label": "Shoes"
+   },
+   {
+    "id": "604486df-573b-4eb7-9c78-7b0a5b1b7392",
+    "label": "Shoes"
+   },
+   {
+    "id": "8648344c-5acb-4f5d-93a1-7e89489489bf",
+    "label": "Shoes"
+   },
+   {
+    "id": "f9712e54-9a7b-4e96-b99a-c43d2832a0e5",
+    "label": "Shoes"
+   },
+   {
+    "id": "a38daaf7-f838-4ad4-9048-6fba9c8f140d",
+    "label": "Shoes"
+   },
+   {
+    "id": "b597ff60-e6b9-4b02-aadf-d6a946b61358",
+    "label": "Shoes"
+   },
+   {
+    "id": "60e150bb-707c-42b6-a527-4acb9a7071f5",
+    "label": "Shoes"
+   },
+   {
+    "id": "00f6e504-7c27-438e-a5d7-bc65e557bb2b",
+    "label": "Shoes"
+   },
+   {
+    "id": "b6c29a96-b6f5-4b91-ab45-e6727d02ad2d",
+    "label": "Shoes"
+   },
+   {
+    "id": "e3b615cd-c024-41b3-b9fa-5040a23b2572",
+    "label": "Shoes"
+   },
+   {
+    "id": "c9da02e3-2c97-49c2-bab7-0e4a6d0af056",
+    "label": "Shoes"
+   },
+   {
+    "id": "0764e0ee-d399-4ec9-8cba-8d4268540cd8",
+    "label": "Shoes"
+   },
+   {
+    "id": "927451d0-6fc4-4d19-b09f-2a30fe0e3628",
+    "label": "Shoes"
+   },
+   {
+    "id": "07d88b75-85a4-407b-aa73-12294a2ff9a8",
+    "label": "Shoes"
+   },
+   {
+    "id": "f5ed50b6-79b3-4d9d-84a9-8010f5e1c581",
+    "label": "Shoes"
+   },
+   {
+    "id": "1e3ce182-d152-4476-8b6c-be3be197debf",
+    "label": "Shoes"
+   },
+   {
+    "id": "1732dcaa-2806-49e4-bf1d-34ab75011593",
+    "label": "Shoes"
+   },
+   {
+    "id": "4c471b57-0825-4544-8bc3-6ec241c2baca",
+    "label": "Shoes"
+   },
+   {
+    "id": "1d887da7-8102-488b-b0f0-ff8c9d507926",
+    "label": "Shoes"
+   },
+   {
+    "id": "76bec031-f9e8-4b13-8b28-e4d216ffc29f",
+    "label": "Shoes"
+   },
+   {
+    "id": "ecd45864-ec3c-4193-90c4-2bc4b3a38eb1",
+    "label": "Shoes"
+   },
+   {
+    "id": "e9c4090d-6f3a-4142-bd36-e5eebc57d641",
+    "label": "Shoes"
+   },
+   {
+    "id": "582d11e0-76bc-4ea1-ac4e-9b8dd752e4eb",
+    "label": "Shoes"
+   },
+   {
+    "id": "2d77ba82-6ebd-4cb0-8e3b-338414051968",
+    "label": "Shoes"
+   },
+   {
+    "id": "73c325ed-47ba-4df3-9b04-d8acab202244",
+    "label": "Shoes"
+   },
+   {
+    "id": "7e970ea2-6f5e-484b-a0d0-ed8da34d78fd",
+    "label": "Shoes"
+   },
+   {
+    "id": "98e89103-64e3-41db-adc0-f83726f757d5",
+    "label": "Shoes"
+   },
+   {
+    "id": "62309a10-d8ff-4f5c-bfb5-85ed0c2682dc",
+    "label": "Shoes"
+   },
+   {
+    "id": "e92b0f2e-dbe8-4d22-a26c-8d81640b739b",
+    "label": "Shoes"
+   },
+   {
+    "id": "b43c6b80-8b07-4b95-946a-956673d18310",
+    "label": "Shoes"
+   },
+   {
+    "id": "82d149a0-7102-4382-886d-797eb011467b",
+    "label": "Shoes"
+   },
+   {
+    "id": "9a7ca413-4c0a-4800-8f08-95e491336b4d",
+    "label": "Shoes"
+   },
+   {
+    "id": "0fd66046-0879-42ab-be2e-a919c8a82aab",
+    "label": "Shoes"
+   },
+   {
+    "id": "a6fc18cc-8c54-472d-b9ab-fcab7dd8e89a",
+    "label": "Shoes"
+   },
+   {
+    "id": "2329e4c9-1172-4379-94de-091621a56a40",
+    "label": "Shoes"
+   },
+   {
+    "id": "dec0cfa4-99d2-440e-9cf2-1f254d9042ac",
+    "label": "Shoes"
+   },
+   {
+    "id": "bf5d5e96-dcd5-43c8-967a-be341517c6cd",
+    "label": "Shoes"
+   },
+   {
+    "id": "f7b209c5-c0c1-4ff8-b643-0b0dbdd1d600",
+    "label": "Shoes"
+   },
+   {
+    "id": "a5edfe23-5bb3-48d5-a296-03d0f623d531",
+    "label": "Shoes"
+   },
+   {
+    "id": "1f971462-0ad3-45ff-b99d-c3d147eda46f",
+    "label": "Shoes"
+   },
+   {
+    "id": "87a3d476-07dc-4ff7-af59-ec1240f95b62",
+    "label": "Shoes"
+   },
+   {
+    "id": "a3e5af58-cc70-48b8-85f7-cd160ba95968",
+    "label": "Shoes"
+   },
+   {
+    "id": "15120826-cc4c-44d4-8648-7f334bf5fd69",
+    "label": "Shoes"
+   },
+   {
+    "id": "5638d62d-50b2-4d40-be07-713ab0313a69",
+    "label": "Shoes"
+   },
+   {
+    "id": "ebb7b9bb-bae5-4865-88c1-3940b7456f40",
+    "label": "Shoes"
+   },
+   {
+    "id": "75b7e88f-093d-453a-9238-a91e18ef80f5",
+    "label": "Shoes"
+   },
+   {
+    "id": "5f838a1c-6ab5-4629-a7cb-4a4755d408bb",
+    "label": "Shoes"
+   },
+   {
+    "id": "7e020806-9182-44e5-a9a2-89a88f06f047",
+    "label": "Shoes"
+   },
+   {
+    "id": "3b86d877-2b9e-4c8b-a6a2-1d87513309d0",
+    "label": "Shoes"
+   },
+   {
+    "id": "fa5fe172-a5b0-465a-bf25-7e22e7af43cf",
+    "label": "Shoes"
+   },
+   {
+    "id": "b7883a04-4a25-47f0-b470-4ab70d3dd58d",
+    "label": "Shoes"
+   },
+   {
+    "id": "f8a7abd7-f479-40d0-ab45-fcdaef82e1c5",
+    "label": "Shoes"
+   },
+   {
+    "id": "230f2a65-e3ab-4be0-84cb-ee4fd3ce60b3",
+    "label": "Shoes"
+   },
+   {
+    "id": "22d0ec9a-ff45-4c64-8f2f-76ca9f1ad164",
+    "label": "Shoes"
+   },
+   {
+    "id": "7c231127-1537-4e7f-af6a-9660f74b477b",
+    "label": "Shoes"
+   },
+   {
+    "id": "e2dd7cf5-e947-4f6f-b8c1-5014322954b7",
+    "label": "Shoes"
+   },
+   {
+    "id": "240f72f6-d5c3-4e64-9d59-179db8a37569",
+    "label": "Shoes"
+   },
+   {
+    "id": "dae8c9d7-d344-499e-9253-57bb2a777fe5",
+    "label": "Shoes"
+   },
+   {
+    "id": "c236c933-e78f-4e73-8ce6-1630b3a6c91f",
+    "label": "Shoes"
+   },
+   {
+    "id": "d9cf6f6d-820e-4ec9-a5ad-4be0e2df3976",
+    "label": "Shoes"
+   },
+   {
+    "id": "18ff3e0e-6676-4f26-8be4-a992217ac524",
+    "label": "Shoes"
+   },
+   {
+    "id": "e6a1b8e7-421b-4840-aa49-3d325064ca80",
+    "label": "Shoes"
+   },
+   {
+    "id": "78c51dc2-9140-445c-b7aa-3a3d0234100c",
+    "label": "Shoes"
+   },
+   {
+    "id": "648efd0f-909a-4d07-8ce1-f11a8dceb9cb",
+    "label": "Shoes"
+   },
+   {
+    "id": "8030ef80-857e-4485-a29d-af320acde3cf",
+    "label": "Shoes"
+   },
+   {
+    "id": "2c116a8a-43d0-4e46-a7c9-f6bd47def3e0",
+    "label": "Shoes"
+   },
+   {
+    "id": "cadf29a3-b15b-49fa-ab60-34534d07e6bb",
+    "label": "Shoes"
+   },
+   {
+    "id": "110dcf71-51c7-4b18-9a45-5d3dc1fef6d8",
+    "label": "Shoes"
+   },
+   {
+    "id": "c85ee6ca-1e04-4a64-b0b8-d01daaa4af1d",
+    "label": "Pants"
+   },
+   {
+    "id": "06c96380-f7bc-46ca-a3fc-9288181f1f69",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "e7118519-3e7d-431a-9d22-2cedd6da1e1d",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "a265ba1a-c515-4643-b6dc-047bbd3b3acf",
+    "label": "Shorts"
+   },
+   {
+    "id": "c1c1ba3d-89c7-419d-b4a6-ad565b074333",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "64e29a42-7110-4435-9278-e85a4327b1fd",
+    "label": "Outwear"
+   },
+   {
+    "id": "5e006644-bc80-4823-9675-426e210b660b",
+    "label": "Shirt"
+   },
+   {
+    "id": "e82d5c1a-96ca-49c8-ac99-2fa5b30c0973",
+    "label": "Pants"
+   },
+   {
+    "id": "0d3cf39f-78f1-440e-9504-f510e75aff0b",
+    "label": "Dress"
+   },
+   {
+    "id": "661dc5c9-966c-483b-b579-feeb4acb7d3c",
+    "label": "Shirt"
+   },
+   {
+    "id": "26fca408-4412-466b-972a-3a160051534a",
+    "label": "Hat"
+   },
+   {
+    "id": "059c0eca-67fc-4357-8969-28de775d3eea",
+    "label": "Undershirt"
+   },
+   {
+    "id": "c6815f1d-54b5-4b94-a8a8-02cd9db5c08a",
+    "label": "Dress"
+   },
+   {
+    "id": "b1b4b5ea-a5ea-485c-9259-514d37cb694d",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "9568b507-e113-4670-ae39-30a444e41cac",
+    "label": "Blouse"
+   },
+   {
+    "id": "3083e116-7dbb-41fb-b4ff-7b5b455ad70f",
+    "label": "Hoodie"
+   },
+   {
+    "id": "4b59aac5-4659-4d41-bdb1-b18f413f70fc",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "426243b1-dd03-428f-b53b-9510ae8955f7",
+    "label": "Pants"
+   },
+   {
+    "id": "c830bb15-ad3b-406a-ab50-4d30e5b95a41",
+    "label": "Outwear"
+   },
+   {
+    "id": "9fa1c9ce-bee7-41b4-b938-910c57f3df4b",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "66085e89-f395-4a3d-b6bc-b254154b7418",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "925435c4-bb63-47d2-9163-83aabbf19d1a",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "6b5007a3-1ea0-4870-9325-cfd312065f78",
+    "label": "Pants"
+   },
+   {
+    "id": "fff22e21-1b3a-474a-861d-51a92bab6cc0",
+    "label": "Pants"
+   },
+   {
+    "id": "41b62eed-99a3-4cae-833f-4f1d31b2954a",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "7e1b6f54-a706-4c84-9653-124cf3e8a2d3",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "5ab0c815-c152-4726-b540-42876b23c34a",
+    "label": "Dress"
+   },
+   {
+    "id": "28f849c5-36f2-4f23-9f0f-7fbdd3e93d61",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "5ddd23ad-e060-4e8a-a5ef-f7d3179567ff",
+    "label": "Shirt"
+   },
+   {
+    "id": "b64300ea-6c71-4a6b-90b7-b6a92aa68742",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "c9672bd2-9042-411e-8cc6-b089ad343a89",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "31b48259-982e-49b2-8bfe-115136532045",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "610bc298-714b-4a48-bffe-aedd8863cba8",
+    "label": "Outwear"
+   },
+   {
+    "id": "4a59229a-9898-40e6-9914-a13d9a9cf661",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "16e5d441-1398-411e-b013-0374019e32a3",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "fd24aa3a-2cce-49a4-b905-a8cd33f35d91",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "ad82f227-e35f-4268-a6e3-ef417bf96656",
+    "label": "Skirt"
+   },
+   {
+    "id": "081b5ec1-13a6-43c8-991f-9ad2020f646a",
+    "label": "Pants"
+   },
+   {
+    "id": "ab6cf197-7901-4bef-b6e3-2f1df054838d",
+    "label": "Top"
+   },
+   {
+    "id": "c1ab2b23-a769-47d8-a2ff-7d7842aa7996",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "0b20fabe-a5f2-4549-bbb2-504ee53dc89d",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "5aac14db-a0b9-4bd2-9b57-254057aeea93",
+    "label": "Hoodie"
+   },
+   {
+    "id": "60a480db-8685-4988-8ee2-31f2b83d07ff",
+    "label": "Pants"
+   },
+   {
+    "id": "8571627a-1599-4c45-a7c8-aac55576e4b8",
+    "label": "Pants"
+   },
+   {
+    "id": "e218f9f6-f7c7-483e-bcd6-c50458c2a3bf",
+    "label": "Undershirt"
+   },
+   {
+    "id": "03103065-f445-44a5-b707-53b73534f57d",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "7cc4f821-7bff-467c-b8c7-6d32b5c9cc6c",
+    "label": "Undershirt"
+   },
+   {
+    "id": "205300ee-2841-440c-a78c-14540fc62d67",
+    "label": "Shirt"
+   },
+   {
+    "id": "8f781680-32ee-441d-b175-72383e485817",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "5f0a3fa0-6a3d-4b68-b213-72766a643de7",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "e88b370b-f3c9-4507-9c3e-3a6552e6716a",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "aa6bb957-1ab8-4590-80d8-e9d825ffd6ff",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "36f8376d-99b9-4349-9a0a-9731897c15da",
+    "label": "Hat"
+   },
+   {
+    "id": "84d794c2-532b-425e-aea0-6454d02ee5c1",
+    "label": "Pants"
+   },
+   {
+    "id": "0a18630c-527b-4d56-9a98-8a0cfe341ab5",
+    "label": "Undershirt"
+   },
+   {
+    "id": "3eff1b57-f96e-481c-838d-205a26663620",
+    "label": "Pants"
+   },
+   {
+    "id": "badd4191-04b8-478f-bb92-83e4cdb67edb",
+    "label": "Shorts"
+   },
+   {
+    "id": "2495090c-7686-482f-842b-f375f2b3bb76",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "f937d0b8-1c6f-432f-86a8-dac89c03b890",
+    "label": "Polo"
+   },
+   {
+    "id": "2110c5ff-9b43-45e2-b9a0-316dd2fb26fe",
+    "label": "Dress"
+   },
+   {
+    "id": "c3c72b7c-d55e-4e4d-9aad-3b18d86ce4e3",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "3c033272-7c3d-40b4-b5c8-e83476b7f168",
+    "label": "Blouse"
+   },
+   {
+    "id": "84971313-7ca7-4193-b8a5-0926e1a5ac0d",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "65033884-8747-4857-967e-af03bd61c6d5",
+    "label": "Hat"
+   },
+   {
+    "id": "1e9db0bb-0f59-44e6-9787-50eaecfd6476",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "0e14e000-69f7-4f11-a686-b98209cbff1d",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "349cf35c-eaad-49af-b0c9-3c88b8d0afc1",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "af22af1c-af7c-43d0-aac9-9e662e6f2497",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "f30ba8bd-dbb8-4670-8d1b-fd13f0972296",
+    "label": "Pants"
+   },
+   {
+    "id": "9d981826-b53b-449b-bf38-ead10ca80682",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "79f47126-3c60-4f15-b4e0-a52307b61590",
+    "label": "Outwear"
+   },
+   {
+    "id": "807b9422-ae64-45ae-8dba-4a5dcda68bbc",
+    "label": "Outwear"
+   },
+   {
+    "id": "61f8ed48-1cf5-4b7d-9d81-08769eecb467",
+    "label": "Polo"
+   },
+   {
+    "id": "9bc8554c-b0b1-4362-b4ec-783c2ecfcdbd",
+    "label": "Shorts"
+   },
+   {
+    "id": "ff795dc2-36b1-4122-bf4a-6e2916a90182",
+    "label": "Outwear"
+   },
+   {
+    "id": "f0b546b4-0181-4be5-9abc-e49d58c4ca0d",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "23fc9080-d15c-4183-8b28-98cf54aaba1c",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "68cca66a-f96c-48a1-863c-77455172be43",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "d971bf4a-aa53-40b6-b90e-db4ab46bae43",
+    "label": "Pants"
+   },
+   {
+    "id": "d543c7a4-ac35-4e34-9f61-9187995c03c8",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "96548af1-6efc-4300-a9a4-2d75ee10f6ae",
+    "label": "Shorts"
+   },
+   {
+    "id": "d7fabb42-59eb-4562-967e-c86d8ec13cbd",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "83ff89cc-04a4-48cc-8452-739a68b38a31",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "91ebc326-3907-45da-9c62-354eb972817b",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "6675593a-8fd6-428e-87f7-dd6125f88264",
+    "label": "Pants"
+   },
+   {
+    "id": "49eb3fa7-099d-45e8-88b0-35b60b42e386",
+    "label": "Pants"
+   },
+   {
+    "id": "d164ed7b-853b-437f-aa37-096fc97c0e70",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "02341619-2fa3-42d4-bb5e-689518228e67",
+    "label": "Skirt"
+   },
+   {
+    "id": "5fcc9116-4153-4438-8024-f0ea54c3b40f",
+    "label": "Pants"
+   },
+   {
+    "id": "7614aedf-0a27-4ad8-973d-2a17a067d540",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "4f7e10cd-6981-4e51-855e-aaaf88c4fa09",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "d610ff11-997d-41bd-bd15-c72ecacce1fe",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "d002bff9-c9a1-402a-b41d-c34c344d57b0",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "672b0d76-2277-4edf-8903-51cd6646b139",
+    "label": "Skirt"
+   },
+   {
+    "id": "ca90c3ef-dfdb-4319-81cc-f76eff35ae3d",
+    "label": "Pants"
+   },
+   {
+    "id": "52ce573c-7d58-466d-a4a4-4ab256a175a6",
+    "label": "Pants"
+   },
+   {
+    "id": "fc2c397f-29cb-4524-b797-5bda35da7d18",
+    "label": "Longsleeve"
+   },
+   {
+    "id": "1f89347d-3fe8-4e0e-853b-67c96c204c9e",
+    "label": "Shirt"
+   },
+   {
+    "id": "3d8f1afa-87f9-4c3a-900d-a40cd0743298",
+    "label": "T-Shirt"
+   },
+   {
+    "id": "d330916e-20fa-47f6-8099-65399ad20265",
+    "label": "Shorts"
+   }
+  ]
+ }
+}

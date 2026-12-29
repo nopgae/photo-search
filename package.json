@@ -1,0 +1,7 @@
+{
+  "name": "photo-search-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "typescript": "^5.9.0" }
+}

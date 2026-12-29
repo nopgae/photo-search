@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사진으로 상품 찾기</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1>사진으로 상품 찾기</h1>
+  <p>사진이나 말로 신발, 가방, 지갑을 찾아요. 확실하지 않으면 모르겠다고 말해요.</p>
+</header>
+<main>
+  <section class="ask" aria-label="찾기">
+    <label id="drop" class="drop">
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp">
+      <img id="preview" alt="" hidden>
+      <span id="drop-text"><strong>사진 고르기</strong><span>끌어다 놓거나 붙여넣어도 돼요. 8MB까지</span></span>
+    </label>
+    <form id="form">
+      <label for="text">말로 찾기</label>
+      <div class="row">
+        <input id="text" type="search" maxlength="100" placeholder="검은색 운동화" autocomplete="off" enterkeyhint="search">
+        <button type="submit">찾기</button>
+      </div>
+    </form>
+    <div class="samples">
+      <h2>예시 사진</h2>
+      <div id="samples"></div>
+    </div>
+  </section>
+  <section class="answer" aria-label="결과">
+    <div id="status" class="status" role="status" data-state="idle"><strong>아직 찾기 전이에요</strong><span>사진을 고르거나 말로 적어 주세요.</span></div>
+    <div id="meter" class="meter" hidden>
+      <div class="track"><div id="fill"></div><i id="limit"></i></div>
+      <p id="meter-text"></p>
+    </div>
+    <ol id="results"></ol>
+  </section>
+</main>
+<footer>상품 사진과 정보: <a href="https://amazon-berkeley-objects.s3.amazonaws.com/index.html" rel="noreferrer">Amazon Berkeley Objects</a> (Amazon.com, UC Berkeley), <a href="https://creativecommons.org/licenses/by/4.0/deed.ko" rel="noreferrer">CC BY 4.0</a>. 연습용으로 만든 화면이고 실제 가게가 아니에요.</footer>
+</body>
+</html>

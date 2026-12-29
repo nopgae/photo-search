@@ -1,0 +1,54 @@
+{
+ "기준 상관": 0.97,
+ "뺀 상품": 20,
+ "뺀 상품 번호": [
+  "B08378ZQBF",
+  "B07Q445KR4",
+  "B07QJZLW6W",
+  "B07QGW2CQL",
+  "B07FF2PVGF",
+  "B07C3HTWLX",
+  "B0846BQ47L",
+  "B07P5R3RKG",
+  "B079Q19HSN",
+  "B07X5VPVDS",
+  "B07913JJ9B",
+  "B07P8Y9PLD",
+  "B07LD9PN5Y",
+  "B07PC5C2J4",
+  "B075ZV3QY7",
+  "B07NQ8MWLP",
+  "B07RV68GFK",
+  "B07RV67WHH",
+  "B07QFPZ8TB",
+  "B07WDYMHMT"
+ ],
+ "그대로": {
+  "recall@1": {
+   "n": 800,
+   "value": 0.68,
+   "low": 0.645514,
+   "high": 0.71218
+  },
+  "recall@5": {
+   "n": 800,
+   "value": 0.82125,
+   "low": 0.79367,
+   "high": 0.847002
+  }
+ },
+ "뺀 뒤": {
+  "recall@1": {
+   "n": 780,
+   "value": 0.678205,
+   "low": 0.642317,
+   "high": 0.712453
+  },
+  "recall@5": {
+   "n": 780,
+   "value": 0.820513,
+   "low": 0.792618,
+   "high": 0.848336
+  }
+ }
+}
